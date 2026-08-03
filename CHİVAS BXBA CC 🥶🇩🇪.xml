@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<!--
+Created by Alight Motion (http://alightmotion.com)
+Exported: 2026-06-22 08:02 AM
+6.2.53 (859)
+-->
+<scene title="CHİVAS BXBA CC 🥶🇩🇪" width="2160" height="2160" exportWidth="1920" exportHeight="1080" bgcolor="#FF000000" totalTime="1983" fps="60" modifiedTime="1782108151812" amver="859" ffver="107" am="com.alightcreative.motion/6.2.53" amplatform="ios" precompose="dynamicResolution" retime="freeze">
+  <shape id="3" label="CHİVAS 🇩🇪" startTime="0" endTime="1966" fillType="color" s=".roundrect">
+    <transform>
+      <location value="891.302185,850.456421,0.000000"/>
+      <scale value="21.655355,21.655355"/>
+    </transform>
+    <fillColor value="#FF93603C"/>
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true"/>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float" value="-0.040000"/>
+      <property name="gamma" type="float" value="0.875000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.satvib" locallyApplied="true">
+      <property name="saturation" type="float" value="-0.775000"/>
+      <property name="vib" type="float" value="1.890000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.satvib" locallyApplied="true">
+      <property name="saturation" type="float" value="1.000000"/>
+      <property name="vib" type="float" value="1.160000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.colortemperature" locallyApplied="true">
+      <property name="temperature" type="float" value="10.980000"/>
+    </effect>
+    <property name="size" type="vec2" value="1685.732178,100.000000"/>
+  </shape>
+  <shape id="5" label="CHİVAS BXBA" startTime="0" endTime="1966" fillType="color" s=".roundrect">
+    <transform>
+      <location value="2255.407227,2741.071045,0.000000"/>
+      <scale value="27.480852,27.480852"/>
+    </transform>
+    <fillColor value="#FF93603C"/>
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true"/>
+    <effect id="com.alightcreative.effects.rays" locallyApplied="true">
+      <property name="centerPoint" type="vec2" value="118.000000,0.000000"/>
+      <property name="intensity" type="float" value="0.530000"/>
+      <property name="strength" type="float" value="2.480000"/>
+      <property name="threshold" type="float" value="0.510000"/>
+    </effect>
+    <property name="size" type="vec2" value="1685.732178,100.000000"/>
+  </shape>
+  <shape id="6" label="🇩🇪" startTime="0" endTime="1966" fillType="color" s=".roundrect">
+    <transform>
+      <location value="1555.636597,965.454834,0.000000"/>
+      <scale value="30.360317,30.360317"/>
+    </transform>
+    <fillColor value="#FF93603C"/>
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true"/>
+    <effect id="com.alightcreative.effects.vignette" locallyApplied="true">
+      <property name="feather" type="float" value="0.978000"/>
+      <property name="overlaycolor" type="color" value="#FFFFFFFF"/>
+      <property name="roundness" type="float" value="2.730000"/>
+      <property name="scale" type="float" value="1.040000"/>
+      <property name="strength" type="float" value="0.670000"/>
+      <property name="tint" type="float" value="0.500000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.highlightshadow" locallyApplied="true">
+      <property name="highlights" type="float" value="2.000000"/>
+      <property name="shadows" type="float" value="0.990000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.rays" locallyApplied="true">
+      <property name="centerPoint" type="vec2" value="-32.000000,-417.000000"/>
+      <property name="fillColor" type="color" value="#FFFF4444"/>
+      <property name="intensity" type="float" value="0.480000"/>
+      <property name="strength" type="float" value="1.860000"/>
+      <property name="threshold" type="float" value="1.000000"/>
+    </effect>
+  </shape>
+  <shape id="10" label="xxw" startTime="0" endTime="1966" fillType="color" s=".rect">
+    <transform>
+      <location value="1052.454468,1115.182129,0.000000"/>
+      <scale value="26.870417,20.152817"/>
+    </transform>
+    <fillColor value="#FFDC51BF"/>
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true"/>
+    <effect id="com.alightcreative.effects.colorize" locallyApplied="true">
+      <property name="tint" type="vec3" value="222.957565,0.060731,0.000000"/>
+    </effect>
+  </shape>
+  <shape id="11" label="❤️☀️💚" startTime="0" endTime="1966" fillType="color" s=".roundrect">
+    <transform>
+      <location value="1110.544922,1237.091187,0.000000"/>
+      <scale value="20.988361,20.988361"/>
+    </transform>
+    <fillColor value="#FFF33C68"/>
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true"/>
+    <effect id="com.alightcreative.effects.colortemperature" locallyApplied="true">
+      <property name="temperature" type="float" value="10.150000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.colorize" locallyApplied="true">
+      <property name="tint" type="vec3" value="-142.980103,0.049611,0.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.satvib" locallyApplied="true">
+      <property name="saturation" type="float" value="-0.070000"/>
+    </effect>
+  </shape>
+  <shape id="9" label="CHİVAS KALİTE" startTime="0" endTime="1983" fillType="color" blending="darken" s=".roundrect">
+    <transform>
+      <location value="1223.384399,865.230652,0.000000"/>
+      <scale value="1.538313,1.538313"/>
+    </transform>
+    <fillColor value="#FF4A51DF"/>
+    <effect id="com.alightcreative.effects.lift" locallyApplied="false"/>
+    <effect id="com.alightcreative.effects.sharpen" locallyApplied="true">
+      <property name="radius" type="float" value="2.200000"/>
+      <property name="strength" type="float" value="7.390000"/>
+    </effect>
+    <property name="size" type="vec2" value="1456.444458,1456.444458"/>
+  </shape>
+</scene>
